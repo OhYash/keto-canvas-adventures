@@ -11,7 +11,7 @@ Senior backend engineer with 7+ years of experience building and operating scala
 ## Skills
 
 **Languages & Frameworks**: Python, Django, TypeScript, C/C++, C#, Docker  
-**Backend & Data**: API design, system design, MySQL, Redis, performance optimization
+**Backend & Data**: API design, system design, MySQL, Redis, performance optimization  
 **Cloud & Ops**: AWS, Docker, CI/CD, observability, incident response  
 
 ---
