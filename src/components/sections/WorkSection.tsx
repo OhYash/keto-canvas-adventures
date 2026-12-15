@@ -426,7 +426,7 @@ const WorkSection: React.FC<WorkSectionProps> = ({
             Open for full-time & freelance opportunities
           </Badge>
         </a>
-        {/* Resume Download. Generated using https://www.junian.dev/markdown-resume; This is also served in WorkSection.tsx */}
+        {/* Resume Download. Generated using https://www.junian.dev/markdown-resume; This is also served in HomeSection.tsx */}
         <a
           href="/personal/Yash-resume-s.pdf"
           download

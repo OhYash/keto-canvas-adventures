@@ -1,18 +1,18 @@
 # Yash Yadav
 
 **Senior Backend Engineer**  
-India | yashyadav.work@outlook.com | +91-81042 71666 | [linkedin.com/in/ohyash/](https://linkedin.com/in/ohyash/) | [ohya.sh/](https://ohya.sh/)
+India | yashyadav.work@outlook.com | +91-8104271666 | [linkedin.com/in/ohyash/](https://linkedin.com/in/ohyash/) | [ohya.sh/](https://ohya.sh/)
 
 ---
 ## Summary
-Backend engineer who owns systems end-to-end. Architected and shipped TestGorilla's largest workflow refactor, the self-serve assessment flow, with zero added complexity for other teams. Scaled it to 52K+ candidates at a 78% completion rate. 7+ years turning ambiguous, high-stakes problems into shipped, low-maintenance systems.
+Senior backend engineer with 7+ years of experience building and operating scalable systems. Architected TestGorilla’s largest workflow refactor, supporting 52K+ candidates, and owned core services handling 30M+ requests per month. Experienced in Python, Django, MySQL, Redis, and AWS.
 
 ---
 ## Skills
 
-**Languages & Frameworks**: Python (Django), TypeScript, C/C++, C#, SQL  
-**Systems & Infra**: AWS, MySQL, PostgreSQL, Redis, Docker, CI/CD  
-**AI Systems**: OpenAI API, LangChain, RAG, Vector Embeddings  
+**Languages & Frameworks**: Python, Django, TypeScript, C/C++, C#, Docker  
+**Backend & Data**: API design, system design, MySQL, Redis, performance optimization
+**Cloud & Ops**: AWS, Docker, CI/CD, observability, incident response  
 
 ---
 ## [Experience](https://ohya.sh/work/)
@@ -21,28 +21,32 @@ Backend engineer who owns systems end-to-end. Architected and shipped TestGorill
 *Remote | October 2022 – August 2026*  
 *Stack: Python, Django, MySQL, Redis, AWS*  
 
-- Designed and shipped the self-serve assessment flow, TestGorilla's largest workflow refactor, shifting the platform from customer-initiated (B2B) to candidate-initiated (B2C). Built it to deploy with **zero changes required from any other team**, scaling to **52K+ candidates** with near-zero post-launch defects.
-- Led the technical design for third-party candidate-data integration across **3 collaborating teams**, aligning implementation choices so no team had to compromise on its own code quality or design.
-- Extended Django's account-state model to support graduated soft/hard-blocking for fraud and sanctions-flagged accounts, now adopted across multiple teams, and closed a loophole in the ID verification flow before it could be exploited.
-- Own a core backend system processing **30M+ requests/month**, maintaining a **<0.1% error rate** and **p95 latency under 150ms** with near-zero on-call burden.
-- Shipped localization across multiple languages, including a headless-Chrome rendering fix that unblocked several teams stuck on font and PDF-generation issues.
+- Designed and shipped the organization’s largest workflow refactor: a self-serve assessment flow that shifted the platform from customer-initiated (B2B) to candidate-initiated (B2C), supporting **52K+ candidates**.
+- Owned a core backend system processing **30M+ requests per month**, maintaining an error rate below **0.1%** and **p95 latency under 150 ms**.
+- Extended Django’s account-state model to support graduated soft and hard blocks for fraud and sanctions-flagged accounts; the model was adopted by multiple teams.
+- Led technical design for a third-party candidate-data integration spanning three teams, aligning the implementation while preserving each team’s code-quality and design standards.
+- Shipped localization across multiple languages and fixed headless Chrome rendering issues affecting fonts and PDF generation, unblocking several teams.
 
 **Software Engineer – Digital Guardian**  
 *Remote (Hyderabad, India) | March 2021 – September 2022*  
 *Stack: C/C++, FreeBSD, Linux*  
 
-- Sole owner of a pre-boot, driver-level component on the Windows client that loads before the OS itself, and the sole point of contact for it among senior engineers.
-- Moved SDK systems engineering from Linux to FreeBSD, fixing memory leaks and boosting **performance by 70%** through optimized compiler configurations.
-- Built a performance profiling library for production code that led to a **54% throughput increase**.
+- Built a production-code profiling library that enabled a **54% throughput increase**.
+- Ported SDK systems engineering from Linux to FreeBSD, fixing memory leaks and **improving performance by 70%** through compiler-configuration optimization.
+- Owned a pre-boot Windows driver-level component, and served as its sole subject matter expert (SME).
 
 **Software Engineer – MAQ Software**  
 *Mumbai, India | April 2019 – March 2021*  
+*Stack: C#, ASP.NET, Azure Cloud, SQL Server*  
+
+- Developed backend services for microservices-based web applications using Azure cloud-native technologies
+- Contributed to Microsoft's learning platform modularization initiative.
 
 ---
 ## [Projects](https://ohya.sh/projects/)
 
-**Paise fit** *(WIP)* [paise.fit](https://paise.fit) — Vite, React, TypeScript, Supabase, Tailwind
-- Solo-designing and building a personal wealth management and financial fitness platform with full financial context (net worth, bank, cards, cash, investments) and self-hosting options without invasive account scrapers.
+**Paise.Fit** [paise.fit](https://paise.fit) — Vite, React, TypeScript, Supabase, Tailwind
+- A personal wealth management and financial fitness platform with full financial context (net worth, bank, cards, cash, investments) and self-hosting option.
 - Built an atomic ledger-derived balance engine with statement-anchored gap detection, polymorphic bank importers, and a live net worth dashboard.
 
 ---
@@ -54,5 +58,5 @@ Backend engineer who owns systems end-to-end. Architected and shipped TestGorill
 ---
 ## Achievements / Highlights
 
-- Winner, TestGorilla Company-wide Ideathon (Croatia, 2024)
-- Solo-built a working ATS demo integrated with the existing TestGorilla app in a 2-day company-wide hackathon (2026)
+- **Winner, TestGorilla company-wide ideathon** — 2024
+- **Built a working LLM-powered ATS demo with the TestGorilla app** during a two-day company-wide hackathon — 2026
