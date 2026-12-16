@@ -428,7 +428,7 @@ const WorkSection: React.FC<WorkSectionProps> = ({
         </a>
         {/* Resume Download. Generated using https://www.junian.dev/markdown-resume; This is also served in HomeSection.tsx */}
         <a
-          href="/personal/Yash-resume-s.pdf"
+          href="/personal/Yash_Yadav.pdf"
           download
           className="flex items-center gap-1.5 text-slate-500 hover:text-slate-700 text-xs transition-colors"
         >

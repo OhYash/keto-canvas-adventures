@@ -158,7 +158,7 @@ const HomeSection: React.FC<HomeSectionProps> = ({
       <div className="pt-3 mt-4 border-t border-slate-800/50 flex items-center justify-between text-[11px] sm:text-xs text-slate-500">
         <span>{homeData.canvasHint}</span>
         <a
-          href="/personal/Yash-resume-s.pdf"
+          href="/personal/Yash_Yadav.pdf"
           download
           className="flex items-center gap-1.5 text-slate-400 hover:text-white transition-colors"
         >
