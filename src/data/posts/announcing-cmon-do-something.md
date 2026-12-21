@@ -10,11 +10,11 @@ tags: ["Build Log", "Automation"]
 
 You know the feeling.
 
-An idea arrives out of nowhere, and suddenly you have cracked the algorithm that will solve your problems, and probably everyone else's. ChatGPT agrees. (Of course it agrees. It never once tells you to go to sleep.)
+An idea arrives out of nowhere, and suddenly you have cracked the algorithm that will solve your problems, and probably everyone else's. Your ChatGPT agrees. (Of course it agrees.)
 
 So you start building that very night. Things click. One feature turns into three, and by the time you glance at the clock it is 4 a.m. "I'll pick this up tomorrow."
 
-Tomorrow goes well too. More iterations, a couple of stubborn bugs fixed, and the codebase starts to feel real.
+Next day goes well too. More iterations, a couple of stubborn bugs fixed, and the codebase starts to feel real.
 
 A week later, the dopamine fades. Two weeks later, a shinier idea walks through the door, and before you know it the old repo is quietly treading water in `~/code` while you are holding up a brand-new folder with both hands.
 
