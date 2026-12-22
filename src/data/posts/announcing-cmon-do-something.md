@@ -59,6 +59,8 @@ I have tried plenty of ways to keep old work moving, from simple reminders to mu
 
 The only rule for this tool was zero maintenance. It runs on Python 3.11+ using only the standard library (`tomllib`, `urllib`, `subprocess`), has no database to tend, and never asks me to update a status board. It checks my repos, nudges me once a day, and leaves the decision to me: pick it back up tonight, archive it cleanly, or let it sink in peace.
 
+If you would rather get nudged over email than Telegram, [gar-cron](https://github.com/prahladyeri/gar-cron) already exists for that: it checks your GitHub commit activity on a schedule and sends an email alert via SMTP when things go quiet (by default after three days). I wanted to watch individual local repos with per-repo thresholds and get a single ping on Telegram instead.
+
 ---
 
 ## What it does under the hood
