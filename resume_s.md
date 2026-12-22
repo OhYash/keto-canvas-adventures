@@ -5,7 +5,7 @@ India | yashyadav.work@outlook.com | +91-8104271666 | [linkedin.com/in/ohyash/](
 
 ---
 ## Summary
-Senior backend engineer with 7+ years of experience building and operating scalable systems. Architected TestGorilla’s largest workflow refactor, supporting 52K+ candidates, and owned core services handling 30M+ requests per month. Experienced in Python, Django, MySQL, Redis, and AWS.
+Senior backend engineer focused on reliable, high-throughput systems and complex workflow delivery; owned services handling 30M+ monthly requests and led a major workflow refactor supporting 52K+ candidates.
 
 ---
 ## Skills
@@ -50,13 +50,13 @@ Senior backend engineer with 7+ years of experience building and operating scala
 - Built an atomic ledger-derived balance engine with statement-anchored gap detection, polymorphic bank importers, and a live net worth dashboard.
 
 ---
-## Education
-
-**B.Tech in Computer Science** | CGPA: 8.69  
-*Lovely Professional University, Punjab, India | 2015 – 2019*
-
----
 ## Achievements / Highlights
 
 - **Winner, TestGorilla company-wide ideathon** — 2024
 - **Built a working LLM-powered ATS demo with the TestGorilla app** during a two-day company-wide hackathon — 2026
+
+---
+## Education
+
+**B.Tech in Computer Science** | CGPA: 8.69  
+*Lovely Professional University, Punjab, India | 2015 – 2019*

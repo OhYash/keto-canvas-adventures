@@ -1,39 +1,35 @@
 {
-  "lastUpdated": "2026-10-25",
-  "teaser": "Back home after traveling through the Balkans. Focus back on work, building, and technical growth — open for full-time roles, freelance, or co-founder matching.",
+  "lastUpdated": "2026-12-23",
+  "teaser": "Based in Alwar, building Paise fit (paise.fit) and weekend hacks, streaming live builds on Twitch — open for full-time roles, freelance, or co-founder matching.",
   "currentPlans": [
     {
       "category": "Focus",
-      "item": "Back home and focus back to the laptop and work.",
-      "lastUpdated": "2026-10-25"
+      "item": "Based in Alwar, focused on building Paise fit and shipping small local tools on the side as weekend hacks.",
+      "lastUpdated": "2026-12-23"
     },
     {
       "category": "Building",
-      "item": "Resumed active engineering builds and technical growth, focusing on Paise fit (paise.fit) for personal wealth management and financial fitness.",
-      "lastUpdated": "2026-11-01",
+      "item": "Mainly working on Paise fit (paise.fit) for personal wealth management and financial fitness, plus weekend hacks like Voice Capture (local GTK4 + whisper.cpp transcription) and C'mon, Do Something (Telegram nudges for quiet Git repos).",
+      "lastUpdated": "2026-12-23",
       "internalTarget": "writing"
+    },
+    {
+      "category": "Streaming",
+      "item": "Live-building small tools on Twitch (twitch.tv/ohy4sh) and uploading recordings to YouTube — recently built Voice Capture live in 40 minutes.",
+      "lastUpdated": "2026-12-21",
+      "link": "https://www.twitch.tv/ohy4sh"
     },
     {
       "category": "Work",
       "item": "Finished up with TestGorilla in August — actively open for full-time roles, freelance, or co-founder match.",
-      "lastUpdated": "2026-10-16",
+      "lastUpdated": "2026-12-23",
       "internalTarget": "contact"
     },
     {
-      "category": "Travel",
-      "item": "Back home in Alwar after traveling through the Balkans (mainly Albania) from mid-September to late October.",
-      "lastUpdated": "2026-10-25"
-    },
-    {
       "category": "Writing",
-      "item": "Launched the Writing & Essays section — published an essay on spatial infinite canvas portfolio architecture.",
-      "lastUpdated": "2026-08-12",
+      "item": "Publishing build logs — recently wrote about Voice Capture (local meeting transcription in 40 minutes) and C'mon, Do Something (zero-dependency Git inactivity nudges).",
+      "lastUpdated": "2026-12-21",
       "internalTarget": "writing"
-    },
-    {
-      "category": "Routine",
-      "item": "Soon to get back to regular gym and workouts.",
-      "lastUpdated": "2026-10-25"
     }
   ]
 }
